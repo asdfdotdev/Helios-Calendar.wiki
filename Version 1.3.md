@@ -1,0 +1,38 @@
+**Available: 21 June 2008**
+
+- New: Language Pack Support
+- New: Google Geocoding Service
+- New: AJAX CAPTCHA Confirmation
+- New: Event Group Registration (Myself + X attendees)
+- New: Icons (http://www.famfamfam.com/lab/icons/silk/)
+- New: iCalendar Subscription - All Events
+- Added: TinyMCE to Newsletter Template Editor
+- Added: Admin Permission Setting For Locations
+- Changed: Admin Console Menu
+- Changed: Pending Events Queue Sorted by Submission Date (Not Event Date)
+- Changed: Selecting Preset Location Hides Location Inputs
+- Changed: Event Registration Layout (Better Event Details)
+- Changed: Region Globals Moved to Language Pack Config File
+- Changed: Keyword Search From Title to FullText Against Title, Description & Custom Location Name
+- Changed: Re-wrote iCalendar Import - More Forgiving With Data Format
+- Moved: Region & Occupation Select List Files to Language Pack
+- Fixed: Minor Calendar Overview Report Fixes
+- Fixed: Custom Location Cities Dropped by Filter
+- Fixed: Filter “Remember” Link Kills IE with No City
+- Fixed: Clear Filter Button (IE)
+- Fixed: Extra URL Variable With Zero Selection (Filter Link Builder & RSS Feed)
+- Fixed: Global Google Maps
+- Fixed: Empty JavaScript Syndication Message
+- Fixed: Send to Friend Email Header
+- Fixed: JavaScript Syndication All Events List Order
+- Fixed: Divide by 0 Error In Calendar Overview Report
+- Fixed: Timezone Offset (Mobile Site, Newsletter)
+- Fixed: &k= missing from admin password reset email.
+- Fixed: Weatherzone.com.au Weather Link
+- Fixed: Event Approve not Sent to Eventful
+- Fixed: Series List Inactive Events - Event Detail
+- Fixed: XHTML 1.0 & CSS 2.1 Validation Clean Up (Footer Links Added)
+- Fixed: vCalendar Download Header (Internet Explorer 6)
+- Updated: Spam Prevention Efforts (Send to Friend, Public Event Submit)
+- Updated: TinyMCE 3.1.0.1, Compressor 2.0.1, SpellChecker 2.0.2
+

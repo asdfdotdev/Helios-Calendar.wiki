@@ -1,0 +1,67 @@
+**Available: 08 January 2010**
+
+- New: Export Template Sort Options
+- New: Export Template Date Format Setting (Long, Short & Associated Press)
+- New: Add Event to Windows Live Calendar
+- New: Hide/Show Location List Option (Location Browse Map)
+- New: Location Google Map Preview Link (Admin Location Edit)
+- New: Search Option to Show Only First Event Series Occurrence in Results
+- New: New Event Notice Admin Account Setting (Toggle On/Off for Each Admin Account)
+- New: Comment Report Notice Admin Account Setting (Toggle On/Off for Each Admin Account)
+- New: Comment Flooding Protection (Admin Console Setting)
+- New: Address Format Language Packs Setting (“US/Can/Aus” or “Europe”)
+- New: Use Region (State/Province/Etc) Input Language Pack Setting (On/Off)
+- New: Location(Venue) API ID Retrieval Option (Eventful)
+- New: Browse by Month/Week Public Calendar Controls
+- New: Google/Yahoo/MySpace OpenID Login Links
+- New: Filter Bots From Event View Statistics
+- New: SEO Improvements
+ - Event Title in H1 Tag
+ - Meta Description, Keywords & Page Title Tool
+ - Unique Meta Description, Keywords & Title For Each Page (Location Map/Search/Submit/etc)
+ - Unique Meta Description & Page Title for each event
+ - Expanded use of rel=nofollow Reduce Duplicate Links (Now: Billboard/Popular/Newest/Series Lists, RSS Links & Language Select)
+- New: Sitemaps (sitemaps.org)
+ - robots.txt File Directs to Sitemap Index
+ - Calendar Sitemap (Static: Public Calendar Pages)
+ - Calendar Events Sitemap (Dynamic: Active Current Events)
+ - Mobile Calendar Sitemap (Static: Mobile Calendar Pages)
+ - Mobile Calendar Events Sitemap (Dynamic: Active Current Events)
+- New: Cleaner Calendar URLs
+ - Removed &year and &month from URLs in Event Detail & Event Browse
+ - Changed theDate to d in Event Browse URL
+- New: Accessibility Improvements
+ - Added text to alt text for linked images
+ - Removed border Attributes in Images (Moved to CSS)
+ - Updated Labels for Public Calendar Form Inputs.
+- New: RSS Feeds
+ - Most Discussed Events Feed
+ - Event's Comments Feed
+- New: Eventbrite API Integration
+ - Second Distributed Publishing Channel (Works like Eventful integration)
+ - Eventbrite Registration Integration (Use Eventbrite for Event Registration)
+ - Sell Tickets for Your Events (Use Eventbrite to manage ticket sales, PayPal & Google Checkout Supported)
+ - Choose between Helios “native” (old RSVP style) or Eventbrite powered event registration (per event setting)
+- Added: hc\_eventnetwork & hc\_locationnetwork tables to DB Purge
+- Added: hc\_adminnotices & hc\_settingsmeta to DB Optimize
+- Added: Eventbrite Stats to Admin Homepage
+- Changed: “Add to Eventful” to “Social Network Submissions” (Admin Event Add/Edit/Approve)
+- Changed: Tweet Stats on Admin Homepage
+- Changed: General Settings & API Settings Separated
+- Changed: Proxy Code For APIs Removed (Security)
+- Changed: Admin Console Menu Fixed to Page
+- Changed: Helios Tawc Removed. It Just Added Noise. We Apologize.
+- Fixed: Control Panel Displays Current Month When year/date Missing From URL (Event Detail)
+- Fixed: Disabled Geocode Fetch in Location Edit Without Google Maps API Key
+- Fixed: Special Characters in Page Title (Now “Hard Coded”, Not JavaScript)
+- Fixed: Duplicate Events in Location RSS Feed
+- Fixed: OpenID Login XRDS Location URL Bug
+- Fixed: Location Merge Search Results Sort Order
+- Fixed: Login Validation Message
+- Fixed: Save Setting Delete Location Map Cache
+- Updated: TinyMCE to 3.2.7
+- Updated: MCImageManager Plug-in to 3.1.1.2
+- Updated: PHP OpenID Library to 2.1.3
+- Maintenance: Event Add/Edit/Approve Code Improved
+- Maintenance: API Code Improved
+

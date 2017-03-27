@@ -1,0 +1,128 @@
+**Available: 1 November 2011**
+
+- Improved: HTML5 & CSS3 Rewrite
+- New: Application Directory Structure (Combined /events & /admin, Root Installation Support by Default)
+- New: Distribution Zip Structure (/upload directory identifies files that require upload)
+- New: Settings
+ - Default “Full Site” & Mobile Themes
+ - Mobile & Bots RegEx (Replaces agents.php File)
+ - iCalendar Feed Size (\# of Events)
+ - iCalendar Update Limit (Minutes)
+ - Maximum Event Submission Limit 0 = Off
+ - Password Strength Requirement On/Off
+ - reCAPTCHA Theme Setting
+ - Password Age Limit (Prompt Admin Users to Change Password After X Days)
+- New: Admin Account Summary
+ - Current Status (Locked/Unlocked)
+ - Login Count
+ - Failed Login Count
+ - Last Login Date & Time
+ - Password Age (Days Since Last Change)
+ - Recent Login History (Last 100 Logins: Date & Time, IP Address and User Agent)
+- New: Caching
+ - Mini-Calendar by Month
+ - Settings & Meta Cache Structure Updated
+ - iCalendar Feed
+- New: SEO Improvements
+ - Mini-Calendar Limited to First-Last Event Range
+ - Canonical URL Support
+ - SEO Breadcrumb Navigation Support
+ - Combined “Full” Site and Mobile Site (URLs & Content Identical, Presentation Customized to Device)
+- New: [Microdata Support](http://schema.org/) (Replaces Microformats)
+ - Event
+ - Place
+ - Organization
+ - Geographical Coordinates
+ - Breadcrumb
+- New Themes Structure
+ - Cleaner, More Semantic HTML5 Markup
+ - Improved [Separation of Presentation & Content](http://en.wikipedia.org/wiki/Separation_of_presentation_and_content)
+ - Component Files Replaced with [Documented Functions](http://en.wikipedia.org/wiki/PHPDoc)
+ - Multi-Theme Support
+- New: Simple Search Theme Component (Keyword Only)
+- New: Default Theme Design
+- New: HTML5 Placeholders in Public Calendar
+- New: “Classic” Theme (1.x Design Updated to HTML5 & CSS3)
+- New: Language Change Selectlist Option (Theme Optional)
+- New: Daily Browse Nav Icon (“Full” Daily Browse Support)
+- New: Decline/Delete Option to Event Series in Pending Events (Faster Event Series Deletion)
+- New: Added TinyMCE to Pending Events Approve/Decline Message
+- New: Test Email Sending Button (verbose output for troubleshooting)
+- New: Edit Event Links in Delete Event
+- New: Database Management Tool
+- New: High-Res Touch Icons (iOS, Android, etc.)
+- New: Admin Password Strength Test (Optional)
+ - Require Minimum Length Six (6) Characters
+ - Require One (1) Numeric Character
+ - Require One (1) Non-Alphanumeric Characters
+ - Require One (1) Capitalized Character
+- New: Reports
+ - Event Activity Report Redesigned
+ - Failed Login Report
+ - Batch Delete in Duplicate Event Report
+ - Recent Events Report Redesigned (Series Limited to Single Entry w/Series Tools)
+- New: Most Popular Event List Ranking Calculation (Average Daily Views instead of Aggregate)
+- New: Browser Specific Integration (Default Theme)
+ - Internet Explorer 9 Pinned Site Jumplist
+ - Opera Speed Dial Display
+- New: Pending Event Approval Email Variables
+ - \[facebook\], \[twitter\] (Social Sharing Tools - Facebook Share Button, Tweet Button)
+ - \[event\] (Event Title as link to event/series in public calendar)
+- Added: Submitter Name to Confirmation Email Text (Pending Event)
+- Added: CAPTCHA to Admin Console Password Change Request Form
+- Added: Event Count to Location Merge
+- Added: IPV6 Datatype Support
+- Updated: Rewrote XML Feed Special Character Filter
+- Updated: JavaScript Event Syndication
+ - Event List Cached as JSON Object
+ - Workload Shifted to Client (Loop JSON Object - No MySQL Connection)
+ - Style Sheet Classes Removed, Syndicate Content Only
+ - Added “Powered by: \[Calendar\_Name\]” to End of List
+- Updated: Security of Admin Password Reset
+ - Password Strength Requirements (Optional)
+ - New Hashed Validation Values
+ - Different Password Required
+- Updated: Cleaner Evernote Clips Formatting (Faster Clip Generation)
+- Updated: Google Maps Support
+ - API v3
+ - Custom Pushpin Support
+ - Mobile Browser Support
+- Changed: Tab Index for Public Forms (Added -1 to skipable items)
+- Changed: Create Series Shows Series Event List After Creation
+- Changed: Admin Edit
+ - Admin List Shows Last Login
+ - Admin List Shows “Last Name, First Name” (Sorted Alphabetically by Last Name)
+ - Show Privileges Settings For Self Edit (Disabled)
+ - Include Password Change Instructions Link (Documentation)
+- Fixed: Tab Index in Public Calendar Forms w/CAPTCHA
+- Fixed: True Monthly Browse (Month Only, No “Overlap”)
+- Fixed: favicon.png Changed to favicon.ico for IE Compatibility
+- Fixed: RSS Feed Text Added to Language Pack
+- Fixed: Mini-Calendar Today Style Not Used When Day has 0 Events
+- Fixed: Clear Location Search Results (Admin Event Search Form)
+- Fixed: Cancel Delete in Pending Event List
+- Fixed: Pending Event QuickLink Count (Past Pending Events)
+- Fixed: Pending Event Series Tweet (Tweet Box Blank)
+- Fixed: Admin Edit Email Notices - Login Failure Checkbox (Unchecked even when active)
+- Fixed: Eventful & Eventbrite API Submissions of Event Series (Event Edit & Pending Event)
+- Fixed: Event Export Location Data Offset
+- Updated: Admin Console Clean Up
+ - HTML5 & CSS3 Rewrite
+ - Simplified Cleaner Style Sheet
+ - Included Overhead Reorganized
+ - Slightly Wider Design
+ - New Date Select Tool Style
+ - Consistent Data “Grid” Sizing
+ - New CSS3 Tooltips, Rewritten Tip Content (Removed wz\_tooltip Library)
+- Updated: TinyMCE
+ - Editor 3.4.7
+ - Added Plug-ins: autolink, autoresize, fullpage (fullpage plug-in in Newsletter Template Only)
+ - ImageManager Plug-in 3.1.3.1
+ - Compressor 2.0.4
+ - Spellchecker 2.0.6
+ - Improved Safari Support
+- Updated: PHPMailer 5.2
+- Removed: Google Maps API Key Requirement
+- Removed: Google Buzz Support ([More Details](http://googleblog.blogspot.com/2011/10/fall-sweep.html))
+- Ended: [Support for Internet Explorer 7 & 6](http://www.refreshmy.com/forum/showthread.php?t=1560)
+

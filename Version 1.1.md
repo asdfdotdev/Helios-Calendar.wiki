@@ -1,0 +1,43 @@
+**Available: 17 June 2006**
+
+- Improved: HTML to XHTML Re-write (Now Fully XHTML 1.0 and CSS 2.0 Compliant)
+- New: Mini-Calendar (Replaces phpCal)
+- New: Mini-Cal Start Day Setting
+- New: Mini-Cal Jump-to-Month
+- New: Admin Browse Event Registrants
+- New: Admin Add/Edit Event Registrants
+- New: Admin Email Registrants
+- New: Global Date Format Setting
+- New: Global Time Format Setting
+- New: Popup Calendar Date Format Setting
+- New: Feed Icons (feedicons.com)
+- New: Replacement State List Structure
+- New: Edit Event During Event Approval
+- New: Send Current Roster to Event Contact
+- New: Email Notification On Failed Admin Login
+- New: Admin Password Retrieval
+- New: “Share Event” Links to Social Bookmark Sites
+- Added: More RSS Syndication Links/Icons
+- Added: Embed, Param and Object tags to Admin TinyMCE
+- Added: “Worldwide” and “Many” to World Forms Country List
+- Added: Default Newsletter Template
+- Fixed: HTML Striped from Hotlist
+- Fixed: Email and URL Registration Display Error
+- Fixed: “Below” to “Above” in Newsletter Registration Email
+- Fixed: Most Popular List (Used Billboard List Size)
+- Fixed: Can Change Time For Disabled Start/End Hour
+- Fixed: Event Recurrence Settings Appear in weird places with some skins
+- Fixed: Event Registration Displays Overflow When 0 People are Registered
+- Fixed: Register For Past Event
+- Fixed: Strip Tags From RSS Feeds
+- Fixed: Event Approve Decline Message Error
+- Fixed: Orphan Event Delete Redirects to Wrong Page
+- Fixed: Email Header Bug (Thanks Tony)
+- Fixed: Prevent Direct Access to Action Pages
+- Fixed: WML Validation Fixes (www.validome.org)
+- Fixed: Change “Account Activated” to “Registration Activated” For Newsletter
+- Fixed: Several Typos (Thanks Tony)
+- Fixed: Password Storage
+- Fixed: Other Misc Bugs
+- Updated: TinyMCE and TinyMCE Compressor (2.0.6.1)
+

@@ -1,0 +1,56 @@
+**Available: 27 April 2010**
+
+- New: reCAPTCHA Support
+- New: Quick Links Menu in Admin Console
+ - View Event in Public Calendar - Edit/Recycle Event
+ - Recycle this Event - Edit Event
+ - Edit this Event - Event Recycle
+ - Settings Link (w/Submission Status) - Pending Event
+ - Location Map Link - Location Add/Edit/Merge
+ - Homepage Notices Moved to Quick Links List
+- New: Google Buzz Share Integration
+- New: Duplicate Events Report
+- New: Filter Component
+- New: Public Calendar Map & Event List Syndication On/Off Setting
+- New: Public Calendar Location Map Syndication Added to Tools
+- New: Redirect Mobile Setting
+- New: Mobile Browser Sniffer
+- New: OpenID User Account Page
+ - Review Account Details
+ - Set “Display Name” (Used in Comments) - Filtered by Censored Words List
+- New: Public Event Tweets \#IamGoing Hastag
+- Added: Recomnds Log to Database Purge
+- Changed: Improved Eventful Submission Filtering & Size Adjustment
+- Changed: Twitter API Integration to OAuth
+- Changed: Facebook “Official” Share Button
+- Improved: Content Filtering (“Smart” Quotes, mdash, etc)
+- Fixed: Event Submit Validation Notice Order
+- Fixed: Added Eventful Description “More Info” Link to Language Pack
+- Fixed: Added Newest Events List Size Setting
+- Fixed: Filter Language Pack List for \_vti\* Directories
+- Fixed: Miscount in Tweet Shortening
+- Fixed: Declining Individual Events with No Categories
+- Fixed: City, State & Zip Missing from RSVP Contact Details (Admin Event Edit)
+- Fixed: Default Language Setting Options Sort
+- Fixed: Event Edit Date Settings Layout Issue
+- Fixed: Improvements were made to Helios Calendar's sentence structure and grammar usage.
+- Fixed: TinyMCE Valid Elements
+- Fixed: Email Character Set Changed to Language Pack Setting Not UTF-8
+- Fixed: Using Eventful API w/International Characters
+- Fixed: Event Export \[event\_date\] Format
+- Fixed: Eventbrite Organizer Resubmit On Save API Settings
+- Fixed: Map Link Display with Europe Address Format
+- Fixed: Admin Add/Edit Permissions Offset
+- Fixed: Escaped Characters
+ - Page Title
+ - Category List
+ - Popular Event Reports
+ - Overview Report
+ - Pending Event List
+ - Location Edit & List
+- Started: [PHP 6 Preparedness](http://us2.php.net/manual/en/migration53.deprecated.php) (Helios Calendar Core)
+ - Removed ereg() Dependence
+ - Removed ereg\_replace() Dependence
+ - Removed split() Dependence
+- Updated: TinyMCE to 3.3.4, Spellchecker Plug-in to 2.0.3, MCImageManager Plug-in to 3.1.2
+

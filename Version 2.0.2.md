@@ -1,0 +1,34 @@
+**Available: 5 March 2012**
+
+- Added: Admin Sign Out Confirmation
+- Added autocomplete Attribute (off) to Form Password Inputs
+- Added: Additional Validation/Filtering to Event Submission
+- Added: HttpOnly Cookie Support
+- Added: Bot filter to Download/Directions/URL Click Report Counters
+- Added: Support for PHP 5.4
+- Fixed: Public Calendar Event Search Results
+- Fixed: Removed Missing Location Header in Submission Notice Email
+- Fixed: No Event Notice Layout in Internet Explorer
+- Fixed: Added Missing Language Pack Entries Follow-Up Report (Non-English Packs)
+- Fixed: Number Input Validation - Sitemap/Event RSVP (Chrome & Opera)
+- Fixed: Syndicated Venue Map Zoom
+- Fixed: Minor Admin Menu Firefox CSS Issue
+- Fixed: Location Merge w/Custom Table Prefix
+- Fixed: Special Character Filtering (Limited Server Config.)
+- Fixed: Theme Directory Path (Available Theme Descriptions)
+- Fixed: Admin Location Search/Merge with Custom Table Prefix
+- Fixed: Internal Database Error Dialog Display Based on config.php error\_reporting() Setting
+- Fixed: Session Naming
+- Fixed: Prebuilt Tweet - Editing Event Series
+- Fixed: iCalendar Import Date Assignment (Extra Event Creation)
+- Fixed: Google+ Button “Jump” on Page Load
+- Fixed: Venues Send to Friend Breadcrumb
+- Fixed: Theme Link Preference Setting in Newsletters
+- Fixed: iOS Touch Icon for iPad
+- Changed: “Customize to Device” Default Newsletter Link Selection for New Subscribers
+- Removed: Unneeded Language Pack Entries
+- Improved: Event Recycle, Search Link & Series First/All Filter (Search/Lists) Support of ONLY\_FULL\_GROUP\_BY
+- Updated: TinyMCE
+ - Editor 3.4.9
+ - MC\_ImageManager Plug-in 3.1.4
+

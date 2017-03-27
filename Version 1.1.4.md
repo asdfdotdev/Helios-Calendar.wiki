@@ -1,0 +1,37 @@
+**Available: 12 February 2007**
+
+- New: Setting to Permit User Event Submission Category Selection
+- New: Setting to Disable TinyMCE
+- New: Setting for 12 or 24 Hour Time Input
+- New: Batch Delete Orphan Events
+- New: Batch Decline/Delete for Pending Events
+- New: Recurring Event Date Confirm (AJAX)
+- New: Event Cost Added to Event Details
+- New: Country to Event Location (matches Location Manager)
+- New: Weather & Map Options (Australia)
+- New: Setting to Show All/Single Multi Date Events on Billboard & RSS Feeds
+- New: Link to Search Results
+- Added: Location City to Event Edit/Delete Search in Admin
+- Added: City to Filter
+- Added: City to Filter Link Builder
+- Added: City to RSS Feed Builder
+- Added: Description to Formatted RSS Output
+- Added: RSS Subscription Link for Live
+- Added: More Anti-Spam Stuff (Public Form CAPTCHA)
+- Moved: Occupation List from DB to File
+- Fixed: Re-Added Link to Event in Sent to Friend
+- Fixed: Postal Code in Event Registrant Form & Table only 5 characters
+- Fixed: “City Name” and “City name” both listed in search.
+- Fixed: Delete Newsletter Template Link
+- Fixed: Admin Event Registrant Add Postal Code field only 5 spaces
+- Fixed: Location Manager in Event Export
+- Fixed: City List in Admin
+- Fixed: Delete Location Event Breakage (Event Edit - Admin, Event Detail - Public)
+- Fixed: Made Event View Count More Honest
+- Fixed: Admin Event Search City List Active Only
+- Fixed: Pending Events Select/Deselect All Link
+- Fixed: Registrant List Overflow When Limit 0
+- Fixed: Blank Location URL Link Output
+- Updated: TinyMCE to 2.0.9, Compressor to 1.1.0 and Spellchecker to 1.0.3.1
+- Updated: Help links in Admin for new documentation
+

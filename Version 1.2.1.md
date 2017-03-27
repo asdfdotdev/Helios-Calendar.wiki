@@ -1,0 +1,34 @@
+**Available: 29 November 2007**
+
+- New: Logo
+- New: Optional Statistics Reporting
+- New: Setting to Disable Locations Map
+- New: LiveClipboard Support
+ - Event Details - Public Calendar (Copy from Calendar - Fixed to Work w/Opera)
+ - Add Event - Admin Console (Paste from Live Clipboard)
+ - Edit Event - Admin Console (Copy to Live Clipboard)
+- New: Browse Events By Location
+- New: Save Custom Submitted Location as New
+- New: Merge Locations
+- New: Mobile Site Accesskey Support
+- New: Mobile Site Search
+- New: iCalendar Import
+- New: Microformat Support, hCalendar & hCard (Event Details)
+- Added: Using More TinyMCE Tools in Admin Console
+- Updated: TinyMCE to 2.1.3
+- Updated: Mobile Site Doctype to 1.2 (Valid)
+- Update: CSS Files Cleaned Up
+- Fixed: Registrant Roster Send to Contact
+- Fixed: JavaScript Syndication Quote Bug
+- Fixed: Event Add/Edit Publish Date Bug
+- Fixed: Various Timezone Offset Bugs
+- Fixed: Locations Map Event Time Bug
+- Fixed: Billboard JavaScript Syndication Bug
+- Fixed: Approve Event Cost Size
+- Fixed: Location Delete Message
+- Fixed: A Few Remaining PHP5 Annoyances
+- Fixed: 12am Event Time Bug (24:00:00 instead of 00:00:00)
+- Fixed: iCalendar Subscription Date Shift
+- Fixed: Postal Code Select
+- Fixed: iCalendar/vCalendar Description Formatting
+

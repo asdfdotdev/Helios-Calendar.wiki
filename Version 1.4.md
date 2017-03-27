@@ -1,0 +1,86 @@
+**Available: 20 June 2009**
+
+- New: OpenID Support
+- New: Event Comments
+- New: Comment Recomnds
+- New: Report Offensive Comments
+- New: Login & Comment Form CAPTCHA Settings
+- New: User Comment History
+- New: Manage (Delete/Ban) OpenIDs
+- New: Admin Comments Management
+- New: Admin Comments Account Permissions
+- New: Censored Word List
+- New: Comments On/Off Setting (Global - Not Per Event)
+- New: New Reported Comment Email Notice (On/Off Setting)
+- New: Recomnds Show/Hide Threshold Setting
+- New: Comments Link in RSS Feeds
+- New: Sub Categories
+- New: Include Event Date & Time in Registrant Email (RSVP) and Roster Send Emails (Admin)
+- New: Custom Weather Link Builder
+- New: Custom Map Link Builder
+- New: Localized Google Maps (Change embedded URL to any Google supports, not just .com)
+- New: Settings, Location Map, Language Select & Tawc Caching
+- New: Language Pack Links Alphabetized (By Language)
+- New: Filter Icon Identifies When Active
+- New: Database Management Tool (New Purging & Optimization Tools)
+- New: Event Pending Status Option of Pending (Edit But Keep Pending)
+- New: Mobile Site Design
+- New: Mobile Site Weekly Browse
+- New: Mobile Site Links - tel: & Google Maps (iPhone Only)
+- New: Event Import Enclosed Char Option - NONE
+- New: Default Template Takes Advantage of Larger Modern Displays
+- New: Map Link in AJAX Location Search Results (Adding/Submitting Events)
+- New: Security Stuff
+- Added: Locations to DB Purge
+- Added: Categories to DB Purge
+- Added: Event/Category Pairings to DB Purge
+- Added: Comments to DB Purge
+- Added: Comment Reports to DB Purge
+- Added: OpendID Users to DB Purge
+- Added: Reported Comment Notice to Admin Homescreen
+- Added: Microformats Notice to “Save to Your Calendar” (Apparently a lot of people didn't know that Helios has supported Microformats since [1.2.1](1.2.1 "wikilink"))
+- Changed: Admin Homepage Quickstats (Now Includes Newsletter, OpenID & Comments Stats)
+- Changed: Event Export Format (Matches Required Import Format Now)
+- Changed: Submission Limit Increased to 3 digit number
+- Changed: Error Messages Direct to members site, Not support@helioscalendar.com (Nonexistent Address)
+- Changed: CAPTCHA Reconfirm Link Removed When Correct
+- Changed: Default Twitter Post Time to 8 hours
+- Changed: Commented out Twitter Replies by Default (You must Make Helios Speek to Specific Users Now)
+- Changed: TinyMCE Uses Date Input Format Setting for Date Insert Tool
+- Changed: Integration Process (Simplified & Improved)
+- Fixed: Finally Completely Fixed RSS Feed Entities/Special Characters Support (IE7 & IE6 Work Now!)
+- Fixed: Mini-Cal Day Abbreviation Array Added to Language Pack
+- Fixed: Timezone for EventDate RSS Feed (Firefox & IE Adjust To Client Time)
+- Fixed: Calendar Overview labels for “Total Event Stats”
+- Fixed: Calendar Overview Math Error
+- Fixed: Validate Event Registration Limit &gt;= 0
+- Fixed: Added 4 Letter Keyword Minimum Validation to Admin Search
+- Fixed: Timezone Offset on Event Register
+- Fixed: Timezone Offset on Email to Friend
+- Fixed: RSS PubDate Changed From Localized to English
+- Fixed: Event Date Past Date Validation (JavaScript) Public Submit & Admin Edit
+- Fixed: Admin Only Locations Missing in AJAX Search Results
+- Fixed: Special Characters in Location Names Corrupted in AJAX Location Search Output
+- Fixed: Special Characters in Location Names Return No Results in AJAX Search
+- Fixed: Missing Interface Items Added to Language Packs
+- Fixed: Minimized Instructions Documentation Link
+- Fixed: JavaScript syndication doesn't localize dates.
+- Fixed: Save to Google Calendar
+- Fixed: Pending Event JavaScript Validation Bug
+- Fixed: Timezone Offset in Search Results
+- Removed: Live Clipboard (Appears to Have Been Abandoned)
+- Removed: Database Prune Tool
+- Updated: TinyMCE 3.2.4.1 (tabfocus plugin ftw!)
+ - Expanded Textarea Size (More Room to Work)
+ - Now Using O2k7 Theme
+ - Admin Menu Now only 3 Lines
+ - Removed Print Plugin
+- Updated: hCalendar Microformats Support
+ - Fixed Location Span
+ - Updated abbr dtstart Date & Time Format
+ - Added rel=“tag” to Category Links
+- Updated: Share this Event Links (Over 70 Sites Now Supported, Updated All Icons)
+- Maintenance: Public Calendar Code Clean Up & Rewrite
+- Maintenance Admin Console Code Clean Up & Rewrite
+- Maintenance Mobile Site Code Clean Up & Rewrite
+

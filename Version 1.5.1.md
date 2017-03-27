@@ -1,0 +1,22 @@
+**Available: 04 February 2010**
+
+- New: Event Recycler
+- New: Login Failure Notice Setting
+- Removed: Clone Event from Event Edit
+- Fixed: Selected State in Event Edit & Pending Forms
+- Fixed: OpenID Library for PHP 5.3+
+- Fixed: Error When Deleting Nonexistent Sitemap Cache
+- Fixed: Moved Components Event Detail Error
+- Fixed: Activity Report Division by 0
+- Fixed: New Admin Account Notices Unsaved
+- Fixed: Past Date Orphan Events Omitted From List
+- Fixed: Duplicate GUID in Comments RSS Feed (Validation)
+- Fixed: Browse Previous Month Link Wrong Date
+- Fixed: Minor Admin UI Updates
+- Fixed: Event Edit API Fail Continue Link
+- Fixed: Currency Symbol in Price Eventful Submission Error
+- Fixed: Eventful Submission Fail (Large Event Details)
+- Fixed: Tweet Submission Fail (“Smart” Quotes & Large Tweets)
+- Changed: Require bit.ly API settings for admin tweets.
+- Changed: Tightened Admin Security (Adjust For Possible IE False Positives)
+- Updated: TinyMCE to 3.3b2

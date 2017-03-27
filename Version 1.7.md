@@ -1,0 +1,112 @@
+**Available: 28 January 2011**
+
+- New: [phpMailer](http://phpmailer.worxware.com/) Support (All Emails)
+- New: Newsletter Mailer Rewrite
+ - Newsletter Drafts
+ - Newsletter Creation Process (Draft Selection)
+ - Newsletter Sending Process (Monitor Progress Per Batch, Pause Sending, Resume Later)
+ - Improved “Crash Proofing” Progress Updated After Each Batch, Resume Mid-Sending
+ - Newsletter Report (Current Stats & Setting Summary)
+- New: Newsletter Queue
+ - Pause Sending For In Progress Newsletters
+ - Browse Sent Newsletters
+ - Sent Newsletter Log (Date/Time, Template Used, \# Recipients)
+ - Newsletters Keyword Search
+ - View Completed Newsletter Report (Current Stats & Setting Summary)
+ - View Archived Newsletter Contents
+- New: Public Newsletter Archive
+ - Browse Sent Newsletters By Month
+ - View Newsletter “View Online” Version
+ - SEO Friendly Content, rel=nofollow Links
+- New: bit.ly QR Code Image Link (Share Event)
+- New: “Smart” Mobile Site Redirect (Direct to Event)
+- New: Caching
+ - Public Calendar Event Lists (Billboard, Most Popular, Newest Events)
+ - Primary RSS Feeds (All, Newest, Featured, Most Popular, Most Discussed Events)
+ - Cities & Zip Code Select Lists
+- New: Subscriber Groups (Segment Subscriber List)
+ - Group Description
+ - Public/Admin Only Status Option
+ - Default Groups (All Subscribers, Test Accounts)
+- New: Newsletter Subscriber Rewrite
+ - Subscriber List Paging
+ - Integrated List Search
+ - Web/Mobile Subscription Option (Events Link to Full/Mobile Calendar)
+ - Subscriber Group Option Setting
+ - Purge Unconfirmed Subscribers Quick Link
+ - Opt-in Email Optional for Admin User Additions
+- New: Public Calendar Subscriber, Edit Subscription & Unsubscribe Form (Double Opt-in/out)
+- New: Email Headers
+ - Helios Version
+ - Helios Fingerprint
+ - Originating IP
+ - Abuse URL
+- New: Newsletter Batch Settings
+ - Batch Size (Emails Per Batch)
+ - Batch Delay (Seconds Between Batches)
+- New: Fail Limit for Admin Console Login in 24hr Period (Default: 5)
+- New: Failed Admin Logins Logged to Database
+- New: Descriptive Email Subject for Pending Event (Approved/Declined)
+- New: View Series Quick Link (Event Edit)
+- New: Edit Series Quick Link (Event Edit)
+- New: Search For Event Series Only (Admin Event Edit Search)
+- New: Official Tweet Button
+- New: Save Clip to Evernote
+- New: New Version Check in Admin Console
+- Added: Event Details to Send to Friend Page
+- Added: Event Date & Time to Send to Friend Email
+- Added: “Please Wait...” Notice to Email Form Buttons (Prevent Multiple Sending)
+- Added: User Agent to Failed Login Email
+- Added: Link to Event/Series in Approval Email
+- Added: Event Title to Email Subject in Contact Mailto Link
+- Added: Newsletter Templates Table to DB Purge
+- Added: Event Series Display Setting to Newest Events List
+- Added: Newsletter Template Variables
+ - \[newest\] (Newest Events List)
+ - \[message\] (Custom Message)
+ - \[track\] (Tracking Image - Counts read newsletters.)
+ - \[facebook\] (Official Share Button)
+ - \[twitter\] (Official Tweet Button)
+ - \[archive\] (Link to Newsletter Archive - “View Online”)
+ - \[forward\] (Link to Forward to a Friend)
+ - \[location-count\] (Number of Event Locations)
+- Changed: Newsletter Template Variables
+ - \[most-viewed\] to \[popular\]
+ - \[billboard-today\] to \[today\]
+ - \[zip\] to \[postal\]
+- Changed: Time to Server Time & Format in Failed Login Email
+- Changed: Only Send Failed Login Email For Account Failures (Non-Account Attempts Ignored)
+- Changed: Email to Friend Page Layout
+- Changed: Allow Subset of Tags in Mobile Event Descriptions
+- Changed: New Admin Welcome Email Lists Account Creator (To Contact w/Questions)
+- Changed: New Admin Welcome Email Lists Active Notices (So Admin Can Edit If Desired)
+- Changed: Cannot Send Pending Event Email When Saved As Pending
+- Changed: Event Details Sharing/Saving Tools Updated
+- Changed: User agent patterns combined into single agents file.
+- Changed: Admin Send RSVP Roster Email Format (Easier to Read)
+ - Added Event Details w/Link
+ - Condensed Parties to Single List Entry
+ - Address Uses Format Setting
+ - Phone/Address Line Omitted When Blank
+- Fixed: RSVP Email Uses Address Setting Format
+- Fixed: New Event Notice Uses Address Setting Format
+- Fixed: 24 Hour Setting Hides No End Time Option
+- Fixed: Mobile Site Validation (JavaScript)
+- Fixed: Twitter API Token Retrieval
+- Fixed: Possible City/Zip Concatenation in Select Options
+- Fixed: Comment Report Icon Layout
+- Fixed: JavaScript Syndication Header Layout
+- Fixed: RSS Feed Titles Added to Language Pack
+- Fixed: Add Event Start Time When Using Server Time Offset
+- Fixed: Event Detail Time Layout (Starts At, TBD)
+- Fixed: iCalendar Validation (Carriage Return/New Line, VERSION Value Location)
+- Fixed: Accented Characters in Google Maps API (Geocode)
+- Fixed: Blank Event Submission w/JavaScript Disabled
+- Fixed: Apostrophes in Default Event Approve/Decline Messages.
+- Fixed: Internet Explorer 6 & 7 CSS Anomalies
+- Upgraded: TinyMCE to 3.3.9.3 (Includes IE9 Beta Support)
+ - Added: advlist Plug-in (Advanced Bullet List Options)
+- Maintenance: Security Improvements
+- Maintenance: JavaScript Clean Up Started
+- Maintenance: Started Adding DocBlocks
+

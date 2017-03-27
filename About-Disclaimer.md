@@ -1,0 +1,3 @@
+Contents of the Helios Calendar Documentation are provided to assist users in their use of Helios Calendar. Use of Helios Calendar with third party resources may be subject to additional licenses or terms governing such third party resources. These applicable terms may prohibit some users from fully following instructions, or employing techniques, described herein. In all cases the authors advise users to **carefully read the licenses and terms governing all resources** they use in conjunction with Helios Calendar and carefully consider if their intended use is permitted under all applicable licenses and service terms.
+
+The contents of the Helios Calendar Documentation **is not** legal advice, nor is it exhaustive for the topics discussed.
