@@ -10,7 +10,7 @@ Before upgrading a production installation it is recommended to make a backup of
 
 ### Upgrade-proof Themes & Hacks
 
-[Click here for tips on upgrade-proofing your customizations.](Helios:_Upgrade-proofing "wikilink")
+[Click here for tips on upgrade-proofing your customization.](./Theme-Upgrade-proofing)
 
 ## Step 2 Performing the Database Upgrade
 
