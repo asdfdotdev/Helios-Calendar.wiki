@@ -27,16 +27,6 @@ As part of the directory consolidation the /admin directory is now located withi
 1. Rename the /admin directory to whatever you like. (Ex: /admincp, /admin\_cp, /cal\_admin, etc.)
 2. Update the AdminRoot in your config.php file to match the new directory name. (config.php is discussed below).
 
-### Zip File Structure
-
-The distribution zip for 2.x has been restructured and contains the following files & directories.
-
-- /do not upload \[dir\]
-- /upload \[dir\]
-- read\_me.txt
-
-The /upload directory now contains the directories & files that should be uploaded to your web server. All other contents of the zip (/do not upload, read\_me.txt) should not be uploaded.
-
 ### globals.php
 
 The globals.php file has been replaced by the config.php file. The global variables within the config.php file have been renamed and reorganized. Instructions for converting your globals.php file to a new config.php file are available below.
