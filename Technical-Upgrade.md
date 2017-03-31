@@ -8,14 +8,6 @@ Before making any changes to a live website always backup your site files and da
 
 Before upgrading a production installation it is recommended to make a backup of your existing site before uploading new files to it.
 
-After downloading the new Helios Calendar distribution zip from the Refresh Members Site extract it using your preferred zip utility. Your **local** Helios Calendar ROOT directory will contain the following directories & files:
-
-- /do not upload \[dir\]
-- /upload \[dir\]
-- read\_me.txt
-
-Upload the contents of the /upload directory to your server where your Helios Calendar install is located, writing over the existing Helios Calendar files.
-
 ### Upgrade-proof Themes & Hacks
 
 [Click here for tips on upgrade-proofing your customizations.](Helios:_Upgrade-proofing "wikilink")
