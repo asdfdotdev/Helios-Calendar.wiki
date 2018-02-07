@@ -1,7 +1,5 @@
 Welcome to the Helios Calendar documentation wiki. This GitHub wiki powered version of the documentation is a continuation of the documentation previously available at the Helios Calendar website.
 
-> NOTE: Access individual documentation pages from your Helios Calendar admin by clicking the help icon.
-
 ## Events
 * [Adding Events](./Event-Adding)
 * [Editing Events](./Event-Editing)
